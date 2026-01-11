@@ -1,6 +1,6 @@
 :pdf-page-size: A4
 :pdf-page-margin: 100
-:imagesdir: /home/antek/Documents/Photogeschichten/RäuberAntek
+:imagesdir: ./
 :bl: pass:[ +]
 
 
@@ -10,7 +10,7 @@
 
 # Detektiv Elio und der Räuber Antek Randale
 
-image::./EliohintermBaum.jpg[align="center" width=300]
+image::./EliohintermBaum.jpg[align="center" witdh=400]
 {bl}
 
 <<<
@@ -67,7 +67,7 @@ weil er auf Kuchen steht._ +
 
 <<<
 
-image::./Kuchenklau.jpg[align="center" width=300 bottom="-140"]
+image::./Kuchenklau.jpg[align="center" width=400]
 {bl}
 
 [.text-center]
@@ -82,7 +82,7 @@ Der Fall ist doch sonnenklar!_ +
 
 <<<
 
-image::./Weinstube.jpg[align="center" width=300]
+image::./Weinstube.jpg[align="center" width=400]
 {bl}
 
 [.text-center]
@@ -108,7 +108,7 @@ im Abendsonnenschein._ +
 
 ## II. Detektiv Elio   
 
-image::./Elio.jpg[align="center" width=300]
+image::./Elio.jpg[align="center" width=400]
 {bl}
 
 [.text-center]
@@ -120,7 +120,7 @@ Wer weiß einen klugen Plan?_ +
 
 <<<
 
-image::./InderBahn.jpg[align="center" width=300]
+image::./InderBahn.jpg[align="center" width=400]
 {bl}
 
 [.text-center]
@@ -247,7 +247,7 @@ noch ein Schuss Magie..._ +
 
 <<<
 
-image::./Hilfesuche.jpg[align="center" width=300]
+image::./Hilfesuche.jpg[align="center" width=400]
 {bl}
 
 [.text-center]
@@ -264,7 +264,7 @@ Räuber fangen kann._ +
 
 <<<
 
-image::./Steckbrief.jpg[align="center" width=300]
+image::./Steckbrief.jpg[align="center" width=400]
 {bl}
 
 [.text-center]
@@ -298,7 +298,7 @@ Hand von Elio._ +
 
 <<<
 
-image::./Koederkuchen.jpg[align="center" width=300]
+image::./Koederkuchen.jpg[align="center" width=400]
 {bl}
 
 [.text-center]
@@ -315,7 +315,7 @@ Köder-Kuchen geht._ +
 
 <<<
 
-image::./Falle.jpg[align="center" width=300]
+image::./Falle.jpg[align="center" width=400]
 {bl}
 
 [.text-center]
@@ -332,7 +332,7 @@ und spricht das Zauberwort._ +
 
 <<<
 
-image::./Zauberspruch.jpg[align="center" width=300]
+image::./Zauberspruch.jpg[align="center" width=400]
 {bl}
 
 [.text-center]
