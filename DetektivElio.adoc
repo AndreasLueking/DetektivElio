@@ -1,0 +1,366 @@
+:pdf-page-size: A4
+:pdf-page-margin: 100
+:imagesdir: /home/antek/Documents/Photogeschichten/RäuberAntek
+:bl: pass:[ +]
+
+
+
+[.text-center]
+[.lead]
+
+# Detektiv Elio und der Räuber Antek Randale
+
+image::./EliohintermBaum.jpg[align="center" width=300]
+{bl}
+
+<<<
+
+[.text-center]
+[.lead]
+
+## I. Der Räuber Antek Randale
+
+image::./AufderLauer.jpg[align="center" width=300]
+{bl}
+
+
+
+[big]_Kennt ihr schon die fatale +
+Geschichte von Antek Randale, +
+dem Räuber im schwarzen Gewand? +
+Er liegt im Wald auf der Lauer,_ +
+
+<<<
+
+image::./HinterderMauer.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_er wartet hinter der Mauer, +
+der schlimmste Gauner im Land!_ +
+
+<<<
+
+image::./Unterschlupf.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Sein Unterschlupf ist tief verborgen. +
+Geschäftsleute leben in Sorgen, +
+sobald er auf Raubzüge geht ..._ +
+
+<<<
+
+image::./ImCafe.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Auch auf den Frankenhöhen, +
+wurd' er im Café gesehen, +
+weil er auf Kuchen steht._ +
+
+<<<
+
+image::./Kuchenklau.jpg[align="center" width=300 bottom="-140"]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Und fehlt in der Theke das Beste +
+vom Kuchen, dann wissen die Gäste: +
+Der Räuber war wieder da! +
+Wer  plündert Vitrine und Schale? +
+Das war wieder Antek Randale! +
+Der Fall ist doch sonnenklar!_ +
+
+<<<
+
+image::./Weinstube.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Auch in den Stuben und Kellern, +
+sucht er nach silbernen Tellern +
+rafft und steckt alles ein._ +
+
+<<<
+
+image::./NachderArbeit.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Er lässt sich einfach nicht fassen! +
+Nach der Arbeit sitzt er gelassen + 
+im Abendsonnenschein._ +
+
+<<<
+
+## II. Detektiv Elio   
+
+image::./Elio.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Von wem kann man Rettung erwarten? +
+Wer kann jetzt helfen und raten? +
+Wer weiß einen klugen Plan?_ +
+
+<<<
+
+image::./InderBahn.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Der Detektiv ist so einer! +
+Schafft Elio es nicht, schafft es keiner! +
+Da kommt er schon an mit der Bahn!_ +
+
+<<<
+
+image::./Tatort.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Er lässt gleich zum Tatort sich führen + 
+und sucht dort auf allen Vieren +
+akribisch nach einer Spur_ +
+
+
+<<<
+
+image::./EliomitSchale.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Und lächelnd hält er die Schale: +
+"Das hier war Antek Randale! +
+Ich kriege dich, warte du nur!"_ +
+
+
+<<<
+
+image::./AufdemTurm.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Hat die Fährte gleich aufgenommen, +
+und ist auf den Turm geklommen +
+dort hat er die beste Sicht!_ +
+
+<<<
+
+image::./EliohintermBaum.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Im Gras hinterm Baum versteckt liegt er + 
+und schwört sich, den Bösewicht kriegt er! +
+"Der Antek entkommt mir nicht!"_ +
+
+<<<
+
+image::./Versteckentdeckt.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Und wirklich! Nach wenigen Stunden +
+ist das Räuberversteck schon gefunden. +
+Doch der Räuber ist auch nicht dumm!_ +
+
+<<<
+
+image::./Fluchtweg.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Ein Fluchtweg ist vorbereitet, +
+und bevor der Räuber entgleitet, +
+schaut er sich grinsend um ..._ +
+
+<<<
+
+image::./Eliotunnel.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Zwar lässt sich Elio nicht bitten, +
+zwar folgt er mit rasenden Schritten +
+und stürzt sich ins Tunnelrohr._ +
+
+<<<
+
+image::./ElioRutsche.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Er saust wie der Wind durch die Höhle, +
+doch findet er keine Seele +
+und kommt endlich alleine hervor._ +
+
+<<<
+
+image::./ZauberinSilvia.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Mancher hat es schon gewußt,  +
+oder sich gedacht, +
+was den Kuchen im Café  +
+so besonders macht! +
+Die Rezepte und dazu  +
+Handwerk und Genie! +
+Doch als "Sahnehäubchen" hilft +
+noch ein Schuss Magie..._ +
+
+<<<
+
+image::./Hilfesuche.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Diese Hilfe wird gebraucht:   +
+Kuchen und Magie! +
+Und wer diese Hilfe sucht, +
+wendet sich an sie. +
+Silvia, die Zauberin! +
+Elio spricht sie an, +
+weil er weiß, daß er mit ihr +
+Räuber fangen kann._ +
+
+<<<
+
+image::./Steckbrief.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Zeigt den Steckbrief, klärt den Plan: +
+List und Zauberei! +
+Statt zu jagen lockt man den  +
+Räuber selbst herbei! +
+Wenn der Räuber sich versteckt +
+und ins Weite flieht, +
+geben wir ihm jetzt ein Ziel, +
+das ihn zu uns zieht._ +
+
+<<<
+
+image::./Kuchenzauber.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Diesem Kuchen, gut gefüllt, mit +
+ Früchten schön versehn, +
+kann wohl niemand und erst recht +
+kein Räuber widerstehn. +
+Wie der Speck die Mäuse fängt, bringt +
+dieser Kuchen so, +
+Räuber Antek direkt in die  +
+Hand von Elio._ +
+
+<<<
+
+image::./Koederkuchen.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Kaum beschlossen, schon getan, +
+der  Kuchen steht bereit. +
+Silvia und Elio +
+verstecken sich zu zweit. +
+Und es dauert gar nicht lang und  +
+vor dem Tresen  steht  +
+Räuber Antek wie er an den +
+Köder-Kuchen geht._ +
+
+<<<
+
+image::./Falle.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Es erhebt sich ein Gebrüll +
+wie man es selten hört. +
+Antek war noch niemals so +
+bei einem Raub gestört. +
+Elio packt ihn bei der Hand +
+zerrt ihn vom Tresen fort, +
+Silvia hebt den Zauberstab +
+und spricht das Zauberwort._ +
+
+<<<
+
+image::./Zauberspruch.jpg[align="center" width=300]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_"Schluss ist mit der Räuberei, +
+vorbei sind Angst und Schreck! +
+Antek Randale, du gibst auf! +
+Flucht hat keinen Zweck! +
+Hokuspokusfidibus! +
+Ich sage, wie es sei: +
+ Du wirst vor ein Gericht gebracht, +
+Schluss mit der Räuberei."_ +
+
+<<<
+
+image::./Verhaftung.jpg[align="center" width=400]
+{bl}
+
+[.text-center]
+[.lead]
+
+[big]_Wie gesprochen, so geschehn, +
+der Räuber wird gefasst, +
+Mit dem Strick gefesselt auch, +
+obwohl es ihm nicht passt.  +
+Widerstand ist zwecklos, denn +
+der Räuber Antek spürt:  +
+Es siegt das Recht und er wird seiner +
+Strafe zugeführt._ +
+

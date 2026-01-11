@@ -1,0 +1,73 @@
+:pdf-page-size: A4
+:pdf-page-margin: 100
+:imagesdir: /home/antek/Documents/Photogeschichten/RäuberAntek
+:bl: pass:[ +]
+
+
+
+[.text-center]
+
+# _Die  Geschichte von Räuber Antek_
+
+I.
+
+
+image::./AufderLauer.jpg[align="center" width=200]
+
+{bl}
+
+
+Kennt ihr schon die fatale +
+Geschichte von Antek Randale, +
+dem Räuber im schwarzen Gewand? +
+
+
+
+image::./ImTor.jpg[align="center" width=200]
+
+Er liegt im Wald auf der Lauer, +
+oder wartet hinter der Mauer + 
+Als Bösewicht ist er bekannt!
+
+image::./Räuberhöhle.jpg[align="center" width=200]
+
+
+
+Sein Unterschlupf ist verborgen +
+Geschäftsleute leben in Sorgen, +
+sobald er auf Raubzüge geht.
+
+
+image::./Kuchenklau.jpg[align="center" width=400]
+
+Auch auf den Frankenhöhen, +
+hat man ihn im Café gesehen, +
+weil er auf Kuchen so steht!
+
+image::./Kuchenverschlingen.jpg[align="center" width=400]
+
+Und fehlt in der Theke das Beste  + 
+vom Kuchen, dann rufen die Gäste: + 
+der Räuber war wieder da!: +
+Wer plündert  Vitrine und Schale, + 
+das war sicher Antek Randale, + 
+der Fall ist doch sonnenklar!
+
+<<<
+
+image::./Weinstube.jpg[align="center" width=400]
+
+
+Auch in den Stuben und Kellern, +
+sucht er nach silbernen Tellern +
+rafft und steckt alles ein.
+
+image::./NachderArbeit.jpg[align="center" width=400]
+
+
+Nach der Arbeit sitzt er gelassen, +
+mit geraubten Tellern und Tassen +
+im Abendsonnenschein. 
+
+
+
